@@ -1,0 +1,14 @@
+# Agents Framework
+langchain[google-genai]
+langchain-google-genai
+langgraph
+langchain-community
+
+# AI Cloud Platform
+fireworks-ai
+
+# Vector Database
+qdrant-client
+
+# essential
+python-dotenv
